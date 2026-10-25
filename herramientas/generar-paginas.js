@@ -100,7 +100,9 @@ function pagina({ ruta, titulo, descripcion, cuerpo, jsonld, migas }) {
   <meta property="og:title" content="${esc(titulo)}">
   <meta property="og:description" content="${esc(descripcion)}">
   <meta property="og:url" content="${url}">
-  <meta property="og:image" content="${SITIO}/img/portada.png">
+  <meta property="og:image" content="${SITIO}/img/portada-v2.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Nunito:wght@700;800;900&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap">
